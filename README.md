@@ -1,20 +1,56 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+🚀 The Last-Minute Life Saver
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/e08fe75e-2d48-4860-9f8c-58b8f1d920fe
-
-## Run Locally
-
-**Prerequisites:**  Node.js
+An AI-powered strategic execution operating system that helps users plan, prioritize, and complete high-stakes tasks before deadlines.
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+📌 Problem Statement
+
+Students, professionals, and entrepreneurs often miss important deadlines because existing productivity tools rely on passive reminders instead of actively guiding users through task completion.
+
+The Last-Minute Life Saver addresses this challenge by using Generative AI to intelligently break complex goals into structured, actionable milestones while providing contextual assistance throughout execution.
+
+
+✨ Key Features
+
+- 🤖 AI-powered task decomposition
+- 🎯 Intelligent task prioritization
+- 🚇 Tactical Subway Pipeline for milestone tracking
+- 🧠 AI Commander Advisor
+- 📊 Real-time progress tracking
+- ⚡ Focus Score, Energy Meter & Mission Velocity
+- 📄 ATS Resume Intelligence
+- 📁 Multi-task workspace
+- 💾 Local task persistence
+- 🎨 Modern cyber-themed responsive interface
+
+🛠 Technologies Used
+
+Frontend
+- React 19
+- TypeScript
+- Tailwind CSS v4
+- Framer Motion
+- Vite
+
+Backend
+- Node.js
+- Express.js
+
+ AI
+- Google Gemini 1.5 Flash API
+
+State Management
+- React Hooks
+- Local Storage
+
+ ☁ Google Technologies Utilized
+
+- Google AI Studio
+- Google Gemini 1.5 Flash API
+- Google Cloud Deployment
+
+🚀 Deployment
+
+Live Application:
+
+https://the-last-minute-life-saver-105901007942.asia-southeast1.run.app
